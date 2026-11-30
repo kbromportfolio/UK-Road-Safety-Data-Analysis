@@ -81,6 +81,23 @@ The Department for Transport describes the open data as police-reported personal
 | `collision_adjusted_severity_serious` | `float64` | DfT model probability for a non-fatal collision to be serious under injury-based reporting. Sum this field to calculate adjusted serious totals; fatal collisions are not assigned an adjustment probability. |
 | `collision_adjusted_severity_slight` | `float64` | DfT model probability for a non-fatal collision to be slight under injury-based reporting. Sum this field to calculate adjusted slight totals; fatal collisions are not assigned an adjustment probability. |
 
+## Derived fields
+
+The cleaned export adds the following fields to the 44 source fields:
+
+| Derived field | Definition |
+|---|---|
+| `month` | Month number derived from `date`, from 1 to 12. |
+| `month_name` | Month name derived from `date`. |
+| `hour` | Hour of day derived from `time`, from 0 to 23. |
+| `is_weekend` | Boolean indicating Sunday or Saturday using `day_of_week` codes 1 and 7. |
+| `time_band` | Hour band: Night, Morning, Daytime, Afternoon, Evening, or Late evening. |
+| `severity_label` | Readable label for `collision_severity`: Fatal, Serious, or Slight. |
+| `urban_rural_label` | Readable label for `urban_or_rural_area`: Urban, Rural, Unallocated, or Unknown. |
+| `light_condition_label` | Readable label for `light_conditions`, including unknown and lighting-unavailable categories. |
+| `weather_condition_label` | Readable label for `weather_conditions`, including unknown and other categories. |
+| `road_surface_condition_label` | Readable label for `road_surface_conditions`, including unknown categories. |
+
 ## Data conventions and profiling notes
 
 - The 44 field names above match the supplied CSV exactly. The data types describe the raw pandas import; date and time are text in the source and should be parsed explicitly when cleaning.

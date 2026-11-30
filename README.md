@@ -2,7 +2,7 @@
 
 ## Phase 1 progress
 
-**Step 1 - Source file confirmation (completed):** The raw data source is `data/raw/dft-road-casualty-statistics-collision-2025.csv`. It is a UTF-8 CSV file containing 101,525 data rows (plus the header), with a file size of approximately 19.35 MB. No additional raw source files were found.
+**Source file confirmation (completed):** The raw data source is `data/raw/dft-road-casualty-statistics-collision-2025.csv`. It is a UTF-8 CSV file containing 101,525 data rows (plus the header), with a file size of approximately 19.35 MB. No additional raw source files were found.
 
 **Version control setup (completed):** The project uses Git on the `main` branch and is connected to the GitHub remote `origin`. Standard Python, Jupyter, environment, editor, and operating-system files are excluded through `.gitignore`.
 
@@ -16,4 +16,9 @@
 
 ## Phase 2 progress
 
-**Step 1 - Standardise column names and data types (completed):** All 44 source names already use lowercase `snake_case`, so no renaming was needed. In `notebooks/02_data_cleaning.ipynb`, identifier fields are preserved as strings, `date` is parsed as `datetime64`, and `time` as elapsed time since midnight (`timedelta64`). Validation confirmed all 101,525 rows, column order, identifiers, and numeric codes are preserved; no cleaned file has been written yet.
+**Standardise column names and data types (completed):** All 44 source names already use lowercase `snake_case`, so no renaming was needed. In `notebooks/02_data_cleaning.ipynb`, identifier fields are preserved as strings, `date` is parsed as `datetime64`, and `time` as elapsed time since midnight (`timedelta64`). Validation confirmed all 101,525 rows, column order, identifiers, and numeric codes are preserved; no cleaned file has been written yet.
+
+**Invalid-record review (completed):** Checked documented fixed-category domains, identifiers, date/year consistency, time range, counts, road numbers, and severity-adjustment probabilities. No violations were found, so no records were removed or corrected. The 2 records with missing coordinates are retained; precise geographic boundary validation remains pending.
+
+**Missing values, duplicates, and cleaned export (completed):** 
+Confirmed no duplicate rows or repeated collision identifiers. The 2 coordinate-incomplete records are retained and preserved as blanks for non-geographic analysis. Ten derived fields were added, and the cleaned 101,525-row, 54-column collision dataset was exported to `data/cleaned/dft-road-casualty-statistics-collision-2025-cleaned.csv`.

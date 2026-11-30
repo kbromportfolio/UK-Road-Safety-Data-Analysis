@@ -2,9 +2,9 @@
 
 ## 1. Review status
 
-**Status:** Initial profiling completed for the supplied collision-level 2025 CSV. Source-code interpretation and full validity checks remain pending.
+**Status:** Initial profiling and rule-based validation completed for the supplied collision-level 2025 CSV. High-cardinality code lookups, the `enhanced_severity_collision` mapping, and precise geographic boundary validation remain pending.
 
-The initial row-level checks are documented below and in `notebooks/01_data_profiling.ipynb`. No data has been cleaned or removed.
+The initial row-level checks are documented below and in `notebooks/01_data_profiling.ipynb`; validation rules and results are in `notebooks/02_data_cleaning.ipynb`. Types and derived fields have been added in the cleaning notebook. No source rows or values were removed or corrected, and the cleaned file is available in `data/cleaned/`.
 
 ## 2. Data sources
 
@@ -28,7 +28,7 @@ Record the source name, publication, extraction date, geographic coverage, and t
 | Check | Method | Severity | Status |
 |---|---|---|---|
 | Missing collision identifiers | Count null or malformed identifiers | High | 0 explicit blanks; `collision_index` is unique |
-| Missing severity | Count null, unknown, or invalid values | High | 0 explicit blanks; source codes require codebook validation |
+| Missing severity | Count null, unknown, or invalid values | High | 0 explicit blanks; all values are valid DfT severity codes |
 | Missing date or time | Count invalid or absent values | High | 0 explicit blanks; all dates parsed in 2025 |
 | Missing geographic coordinates | Count null, zero, and out-of-range values | High | 2 records missing all four coordinate fields (8 blank cells) |
 | Missing vehicle or casualty counts | Compare nulls and invalid negatives | High | 0 explicit blanks in either count field |
@@ -46,14 +46,14 @@ Record the source name, publication, extraction date, geographic coverage, and t
 
 | Check | Expected rule | Status |
 |---|---|---|
-| Severity | Expected category values or documented source codes | Pending |
+| Severity | Expected category values or documented source codes | All 101,525 values are in the DfT set {1, 2, 3} |
 | Date | Parseable and within the documented data period | All 101,525 dates parsed; range is 2025-01-01 to 2025-12-31 |
-| Time | Within 00:00-23:59 after parsing | Pending |
-| Latitude | Within the plausible UK geographic range | Pending |
-| Longitude | Within the plausible UK geographic range | Pending |
-| Vehicle count | Integer greater than or equal to zero | Pending |
-| Casualty count | Integer greater than or equal to zero | Pending |
-| Speed limit | Integer in a documented set or null | Pending |
+| Time | Within 00:00-23:59 after parsing | All 101,525 values match the source `HH:MM` format and are within one day |
+| Latitude | Within the plausible UK geographic range | 2 records have missing coordinates; precise boundary validation pending |
+| Longitude | Within the plausible UK geographic range | 2 records have missing coordinates; precise boundary validation pending |
+| Vehicle count | Integer greater than or equal to one for a recorded collision | No non-positive values found |
+| Casualty count | Integer greater than or equal to one for a recorded personal-injury collision | No non-positive values found |
+| Speed limit | Integer in a documented set or null | All values are in the DfT documented code set |
 
 ## 6. Consistency checks
 
@@ -88,11 +88,11 @@ Update this section after the cleaning notebook runs.
 
 | Metric | Initial | After cleaning | Rule or notebook |
 |---|---:|---:|---|
-| Raw row count | 101,525 | Pending | `01_data_profiling.ipynb` |
-| Removed duplicates | 0 found; none removed | Pending | `01_data_profiling.ipynb` |
-| Removed invalid records | Pending | Pending | To be recorded |
-| Cleaned row count | Pending | Pending | To be recorded |
-| Missing coordinate rows | 2 | Pending | `01_data_profiling.ipynb` |
+| Raw row count | 101,525 | 101,525 | `01_data_profiling.ipynb` |
+| Removed duplicates | 0 found; none removed | 0 removed | `01_data_profiling.ipynb` |
+| Removed invalid records | 0 identified; none removed | 0 removed | `02_data_cleaning.ipynb` |
+| Cleaned row count | 101,525 | 101,525 | `02_data_cleaning.ipynb` |
+| Missing coordinate rows | 2 | 2 retained | `02_data_cleaning.ipynb` |
 
 ## 11. Limitations
 

@@ -13,3 +13,7 @@
 **Initial missing-value and duplicate checks (completed):** Found 8 explicit missing cells, all in the four coordinate columns across 2 records. No exact duplicate rows or repeated collision identifiers were found. Source `-1` codes are recorded separately from blanks in the profiling notebook and data quality report.
 
 **Data dictionary (completed):** Updated `documents/data_dictionary.md` to match all 44 raw collision fields, their imported types, definitions, and key coding notes. Definitions and code mappings reference the official DfT 2025 data guide; fields without a documented mapping are flagged for confirmation.
+
+## Phase 2 progress
+
+**Step 1 - Standardise column names and data types (completed):** All 44 source names already use lowercase `snake_case`, so no renaming was needed. In `notebooks/02_data_cleaning.ipynb`, identifier fields are preserved as strings, `date` is parsed as `datetime64`, and `time` as elapsed time since midnight (`timedelta64`). Validation confirmed all 101,525 rows, column order, identifiers, and numeric codes are preserved; no cleaned file has been written yet.

@@ -73,5 +73,5 @@
 
 ## Milestone status
 
-The repository currently contains notebooks and report folders, but source data and populated analysis outputs were not available when this plan was created. Phase dates should be updated once the dataset and delivery schedule are confirmed.
+Phases 1 and 2 are complete, and Phase 3 has been populated and executed with the supplied 2025 collision dataset. Phase 4 visualisation and Phase 5 reporting remain. Phase dates should be updated once the delivery schedule is confirmed.
 

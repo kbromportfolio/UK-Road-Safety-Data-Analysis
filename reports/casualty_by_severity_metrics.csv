@@ -1,0 +1,4 @@
+severity_label,collisions,casualties,mean_casualties,max_casualties
+Fatal,1453,2378,1.637,25
+Serious,25191,33812,1.342,142
+Slight,74881,91693,1.225,12

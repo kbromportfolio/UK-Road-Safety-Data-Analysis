@@ -1,0 +1,4 @@
+urban_rural_label,Fatal,Serious,Slight,total,fatal_or_serious_pct
+Urban,521,15507,51120,67148,23.87
+Rural,932,9682,23759,34373,30.88
+Unallocated,0,2,2,4,50.0

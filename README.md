@@ -2,8 +2,10 @@
 
 ## Phase 1 progress
 
-**Step 1 - Source file confirmation (completed):** The raw data source is `data/raw/dft-road-casualty-statistics-collision-2025.csv`. It is a UTF-8 CSV file containing 101,526 data rows (plus the header), with a file size of approximately 19.35 MB. No additional raw source files were found.
+**Step 1 - Source file confirmation (completed):** The raw data source is `data/raw/dft-road-casualty-statistics-collision-2025.csv`. It is a UTF-8 CSV file containing 101,525 data rows (plus the header), with a file size of approximately 19.35 MB. No additional raw source files were found.
 
 **Version control setup (completed):** The project uses Git on the `main` branch and is connected to the GitHub remote `origin`. Standard Python, Jupyter, environment, editor, and operating-system files are excluded through `.gitignore`.
 
 **Python environment and requirements (completed):** Created the project virtual environment in `.venv` and installed the packages listed in `requirements.txt`. Activate it in PowerShell with `.\.venv\Scripts\Activate.ps1`; dependency imports and `pip check` passed.
+
+**Schema, ranges, and date coverage (completed):** Profiled the raw CSV in `notebooks/01_data_profiling.ipynb`. It contains 101,525 rows and 44 columns. Parsed dates span 2025-01-01 to 2025-12-31 with no parse failures. The notebook records inferred column types, numeric ranges, and selected coded-value counts; sentinel values remain unchanged for the cleaning stage.

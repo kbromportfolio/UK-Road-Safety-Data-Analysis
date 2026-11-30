@@ -11,3 +11,5 @@
 **Schema, ranges, and date coverage (completed):** Profiled the raw CSV in `notebooks/01_data_profiling.ipynb`. It contains 101,525 rows and 44 columns. Parsed dates span 2025-01-01 to 2025-12-31 with no parse failures. The notebook records inferred column types, numeric ranges, and selected coded-value counts; sentinel values remain unchanged for the cleaning stage.
 
 **Initial missing-value and duplicate checks (completed):** Found 8 explicit missing cells, all in the four coordinate columns across 2 records. No exact duplicate rows or repeated collision identifiers were found. Source `-1` codes are recorded separately from blanks in the profiling notebook and data quality report.
+
+**Data dictionary (completed):** Updated `documents/data_dictionary.md` to match all 44 raw collision fields, their imported types, definitions, and key coding notes. Definitions and code mappings reference the official DfT 2025 data guide; fields without a documented mapping are flagged for confirmation.

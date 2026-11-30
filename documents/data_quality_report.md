@@ -12,7 +12,7 @@ Record the source name, publication, extraction date, geographic coverage, and t
 
 | Source file | Format | Period | Coverage | Record count | Notes |
 |---|---|---|---|---:|---|
-| `dft-road-casualty-statistics-collision-2025.csv` | UTF-8 CSV | 2025 | Not verified from file contents | 101,525 | Collision-level table; 44 columns |
+| `dft-road-casualty-statistics-collision-2025.csv` | UTF-8 CSV | 2025 | Great Britain (DfT open data) | 101,525 | Collision-level table; 44 columns |
 
 ## 3. Planned structural checks
 

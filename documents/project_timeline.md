@@ -73,5 +73,5 @@
 
 ## Milestone status
 
-Phases 1, 2, 3, and 4 are complete: the dataset is cleaned and analysed, and final visualisations have been exported. Phase 5 reporting remains. Phase dates should be updated once the delivery schedule is confirmed.
+Phases 1 through 5 are complete: the dataset is cleaned and analysed, visualisations have been exported, and findings and recommendations are documented. Phase dates should be updated once the delivery schedule is confirmed.
 

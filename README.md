@@ -16,7 +16,7 @@
 
 ## Phase 2 progress
 
-**Standardise column names and data types (completed):** All 44 source names already use lowercase `snake_case`, so no renaming was needed. In `notebooks/02_data_cleaning.ipynb`, identifier fields are preserved as strings, `date` is parsed as `datetime64`, and `time` as elapsed time since midnight (`timedelta64`). Validation confirmed all 101,525 rows, column order, identifiers, and numeric codes are preserved; no cleaned file has been written yet.
+**Standardise column names and data types (completed):** All 44 source names already use lowercase `snake_case`, so no renaming was needed. In `notebooks/02_data_cleaning.ipynb`, identifier fields are preserved as strings, `date` is parsed as `datetime64`, and `time` as elapsed time since midnight (`timedelta64`). Validation confirmed all 101,525 rows, column order, identifiers, and numeric codes are preserved.
 
 **Invalid-record review (completed):** Checked documented fixed-category domains, identifiers, date/year consistency, time range, counts, road numbers, and severity-adjustment probabilities. No violations were found, so no records were removed or corrected. The 2 records with missing coordinates are retained; precise geographic boundary validation remains pending.
 
@@ -26,3 +26,5 @@ Confirmed no duplicate rows or repeated collision identifiers. The 2 coordinate-
 **Phase 3 - Exploratory and statistical analysis (completed):** Populated `notebooks/03_data_analysis.ipynb` with temporal, urban/rural, severity, condition, casualty, and categorical-association summaries. It recorded 1453 fatal, 25191 serious, and 74881 slight collisions, with supporting metrics exported to `reports/`.
 
 **Phase 4 - Visualisation (completed):** Populated and executed `notebooks/04_data_visualisation.ipynb`. Exported six figures to `images/` covering monthly and weekday collisions, severity distribution, urban/rural severity share, weather profiles, and mapped collision locations.
+
+**Phase 5 - Reporting (completed):** Completed `reports/findings_and_recommendations.md` with validated descriptive findings, cautious recommendations for further analysis, and explicit data limitations.

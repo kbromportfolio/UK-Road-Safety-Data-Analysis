@@ -24,3 +24,5 @@
 Confirmed no duplicate rows or repeated collision identifiers. The 2 coordinate-incomplete records are retained and preserved as blanks for non-geographic analysis. Ten derived fields were added, and the cleaned 101,525-row, 54-column collision dataset was exported to `data/cleaned/dft-road-casualty-statistics-collision-2025-cleaned.csv`.
 
 **Phase 3 - Exploratory and statistical analysis (completed):** Populated `notebooks/03_data_analysis.ipynb` with temporal, urban/rural, severity, condition, casualty, and categorical-association summaries. It recorded 1453 fatal, 25191 serious, and 74881 slight collisions, with supporting metrics exported to `reports/`.
+
+**Phase 4 - Visualisation (completed):** Populated and executed `notebooks/04_data_visualisation.ipynb`. Exported six figures to `images/` covering monthly and weekday collisions, severity distribution, urban/rural severity share, weather profiles, and mapped collision locations.

@@ -73,5 +73,5 @@
 
 ## Milestone status
 
-Phases 1 and 2 are complete, and Phase 3 has been populated and executed with the supplied 2025 collision dataset. Phase 4 visualisation and Phase 5 reporting remain. Phase dates should be updated once the delivery schedule is confirmed.
+Phases 1, 2, 3, and 4 are complete: the dataset is cleaned and analysed, and final visualisations have been exported. Phase 5 reporting remains. Phase dates should be updated once the delivery schedule is confirmed.
 

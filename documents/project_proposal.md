@@ -16,7 +16,6 @@ The project uses notebooks to profile, clean, analyse, and visualise the data, a
 
 ## 3. Research questions
 
-2. When and where do collisions occur most frequently?
 1. Within 2025, how did monthly collision volume and severity vary?
 2. When and where were collisions recorded most frequently?
 3. Which recorded road, weather, light, and surface categories had higher fatal-or-serious shares?

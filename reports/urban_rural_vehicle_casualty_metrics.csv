@@ -1,0 +1,4 @@
+urban_rural_label,collisions,vehicles,casualties,vehicles_per_collision,casualties_per_collision,fatal_or_serious_pct
+Rural,34373,64292,48273,1.87,1.404,30.88
+Unallocated,4,9,5,2.25,1.25,50.0
+Urban,67148,119647,79605,1.782,1.186,23.87

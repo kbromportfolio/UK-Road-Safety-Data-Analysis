@@ -2,25 +2,26 @@
 
 ## 1. Project overview
 
-This project analyses UK road collision data to identify patterns in crash severity, frequency, location, vehicle involvement, casualties, road conditions, weather, and time of day.
+This project analyses Department for Transport road collision data for Great Britain to describe patterns in collision severity, frequency, location, vehicle involvement, casualties, road conditions, weather, and time of day.
 
-The analysis will use the project's notebooks to profile, clean, analyse, and visualise the available data, and will conclude with actionable findings and recommendations.
+The project uses notebooks to profile, clean, analyse, and visualise the data, and concludes with evidence-based findings and recommendations for further investigation.
 
 ## 2. Objectives
 
 - Assess data quality and document cleaning decisions.
 - Explore collision patterns across time, location, road type, weather, and light conditions.
 - Compare casualty and severity outcomes across collision contexts.
-- Identify high-risk patterns that could inform prevention and road-safety strategies.
+- Identify descriptive patterns in collision frequency and severity that merit further investigation.
 - Produce clear visual summaries and evidence-based recommendations.
 
 ## 3. Research questions
 
-1. How has the number and severity of road collisions changed over time?
 2. When and where do collisions occur most frequently?
-3. Which road, weather, and light conditions are associated with severe outcomes?
-4. How do vehicle and casualty counts vary between urban and rural areas?
-5. Are any geographic areas or road types disproportionately represented in severe collisions?
+1. Within 2025, how did monthly collision volume and severity vary?
+2. When and where were collisions recorded most frequently?
+3. Which recorded road, weather, light, and surface categories had higher fatal-or-serious shares?
+4. How did vehicle and casualty totals vary between urban and rural collisions?
+5. Which road layouts had the highest collision count and fatal-or-serious share, and can these data establish geographic or exposure-adjusted disproportionality?
 
 ## 4. Scope
 
@@ -29,7 +30,7 @@ The analysis will use the project's notebooks to profile, clean, analyse, and vi
 - Data profiling and validation.
 - Cleaning and standardising source fields.
 - Descriptive and exploratory analysis.
-- Geospatial, temporal, and categorical visualisations.
+- Geographic mapping, temporal, and categorical visualisations.
 - A summary of findings and recommendations.
 
 ### Out of scope
@@ -41,9 +42,9 @@ The analysis will use the project's notebooks to profile, clean, analyse, and vi
 
 ## 5. Data
 
-The project expects UK road-safety collision data under `data/raw/`, with cleaned outputs under `data/cleaned/`. The data may include collision-level information such as date and time, location, severity, vehicle involvement, casualties, road conditions, weather, and light conditions.
+The project uses the Department for Transport's 2025 collision-level file, `data/raw/dft-road-casualty-statistics-collision-2025.csv`, which contains 101,525 records and 44 source fields for Great Britain. The file includes date and time, location, collision severity, vehicle and casualty counts, road conditions, weather, and light conditions. It is not a linked vehicle- or casualty-level dataset, and it covers one calendar year. The cleaned output is stored under `data/cleaned/`.
 
-Any supplied dataset will be documented in `data_dictionary.md` and reviewed using `data_quality_report.md`.
+The source fields are documented in `documents/data_dictionary.md`, and data quality checks and limitations are recorded in `documents/data_quality_report.md`.
 
 ## 6. Methodology
 
@@ -51,7 +52,7 @@ Any supplied dataset will be documented in `data_dictionary.md` and reviewed usi
 2. Standardise column names and data types.
 3. Handle missing, invalid, and duplicate records using transparent rules.
 4. Engineer analysis fields where appropriate.
-5. Conduct exploratory, temporal, geographic, and categorical analysis.
+5. Conduct descriptive exploratory, temporal, mapped geographic, and categorical analysis.
 6. Build concise visualisations.
 7. Translate observations into cautious findings and recommendations.
 

@@ -2,7 +2,7 @@
 
 ## Executive summary
 
-This report summarises 101,525 police-reported personal-injury collisions in Great Britain during 2025. The analysis is descriptive and identifies patterns for further investigation; it does not establish why collisions occurred or estimate risk per journey.
+This report summarises 101,525 police-reported personal-injury collisions in Great Britain during 2025. The findings are descriptive and identify patterns for further investigation; they do not establish causation or estimate exposure-adjusted risk per journey.
 
 - There were 1,453 fatal, 25,191 serious, and 74,881 slight collisions. Fatal and serious collisions together represented 26.24% of the records.
 - Rural records had a higher fatal-or-serious share than urban records (30.88% versus 23.87%), while urban areas had more collisions overall (67,148 versus 34,373).

@@ -28,7 +28,3 @@ Confirmed no duplicate rows or repeated collision identifiers. The 2 coordinate-
 **Phase 4 - Visualisation (completed):** Populated and executed `notebooks/04_data_visualisation.ipynb`. Exported six figures to `images/` covering monthly and weekday collisions, severity distribution, urban/rural severity share, weather profiles, and mapped collision locations.
 
 **Phase 5 - Reporting (completed):** Completed `reports/findings_and_recommendations.md` with validated descriptive findings, cautious recommendations for further analysis, and explicit data limitations.
-
-## Final review
-
-**Results cross-check (completed):** Numerical findings in [the findings and recommendations report](reports/findings_and_recommendations.md) were checked against the supporting CSV metrics and cleaned dataset. Checks covered overall and severity totals, monthly and weekday results, urban/rural comparisons, time bands, road types, and road and environmental conditions. No discrepancies were found. Time-band figures were verified directly against the cleaned dataset because no separate time-band CSV is exported. Findings are descriptive; they do not establish causation or exposure-adjusted risk.
